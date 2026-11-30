@@ -105,3 +105,11 @@ container with dependencies from `requirements.txt` only; results are in
 Apache License 2.0. See [LICENSE](LICENSE). Attribution and third-party
 acknowledgements (ggwave, the RFCs, PyNaCl, and others) are in [NOTICE](NOTICE).
 Reuse with credit is welcome.
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-A2A-Task`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task): content-addressed refs for A2A task delegations
+- [`algovoi-rfc9421-a2a`](https://github.com/chopmob-cloud/algovoi-rfc9421-a2a): A2A per-message signing over the RFC 9421 signer and verifier
+- [`algovoi-compliance-gate-a2a`](https://github.com/chopmob-cloud/algovoi-compliance-gate-a2a): the no-PII, geo-bound compliance receipt for A2A payments
+<!-- related:end -->
